@@ -40,4 +40,4 @@ With Fumble Bot, you can **track your ELO ratings** and **organize tournaments**
 ---
 
 ## Quick Links
-- [Tournament Commands Guide](./Tournament-Commands-Guide.md)  
+- [Tournament Commands Guide](./Tournament-Commands-Guide)  
