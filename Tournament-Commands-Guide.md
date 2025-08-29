@@ -115,6 +115,8 @@ Once enough players have joined, the organizer can start the tournament:
 
 ⚠️ Only the organizer can run this command.
 
+### Swiss Rounds and Phase 2 (Day 2) based on players
+
 Once the tournament has started, the bot will calculate rounds, phase 2 (or Day 2) and top cut requirements, based on the amount of player that joined:
 
 - Less than 4 players: The tournament cannot start.
